@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: aqua;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .container-card {
+      background-color: antiquewhite;
+      max-width: 800px;
+      margin: 150px auto;
+      border-radius: 15px;
+      padding-bottom: 20px;
+    }
+
+    .container-card h1 {
+      color: red;
+      text-align: center;
+      padding-top: 40px;
+    }
+
+    .container-card img {
+      width: 150px;
+      height: 200px;
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+    }
+
+    .container-card p {
+      font-size: 16px;
+      font-weight: bold;
+      text-align: left;
+      line-height: 1.6;
+      padding: 0 30px;
+    }
+
+    /* Button container */
+    .btn-container {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      padding: 20px 0;
+    }
+
+    /* Common button styles */
+    .btn {
+       display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      width: 110px;
+      height: 38px;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    /* Individual buttons */
+    .link-button {
+      background-color: skyblue;
+    }
+
+    .git-button {
+      background-color: grey;
+    }
+
+    .mail-button {
+      background-color: red;
+    }
+
+    /* Hover effects */
+    .link-button:hover {
+      background-color: #0077b5;
+      transform: translateY(-2px);
+    }
+
+    .git-button:hover {
+      background-color: #333;
+      transform: translateY(-2px);
+    }
+
+    .mail-button:hover {
+      background-color: darkred;
+      transform: translateY(-2px);
+    }
+
+    /* Mobile responsive */
+    @media (max-width: 600px) {
+      .container-card {
+        margin: 40px 15px;
+      }
+
+      .btn-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container-card">
+    <h1>ABOUT ME</h1>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfE_srswt9PQeqxe64OD-WQWCwCBHOotrCr158vtJcaZDgfhw0fQ3jdxe16AAnjnB-yhx4ImL8VVGGFG0DQBZrorUsIVg98UEStV5Zzg&s=10"
+         alt="Profile Image">
+
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione doloremque error,
+      omnis eaque autem tenetur corrupti inventore deserunt distinctio at dolorem maiores eum
+      exercitationem, sequi nemo sit alias necessitatibus ipsum animi voluptatibus.
+    </p>
+
+    <div class="btn-container">
+      <a href="https://linkedin.com/in/sathyakavi" target="_blank" class="btn link-button">LinkedIn</a>
+      <a href="https://github.com/Sathya1803" target="_blank" class="btn git-button">GitHub</a>
+      <a href="mailto:sathyarajkumar183@gmail.com" class="btn mail-button">Email</a>
+    </div>
+  </div>
+
+</body>
+</html>
